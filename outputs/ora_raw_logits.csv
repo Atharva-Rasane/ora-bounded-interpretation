@@ -1,0 +1,561 @@
+task,surface,condition,condition_side,layer,logit_label,logit_index,logit
+chavi_kadh,chavi kadh,remove_key_context,left,0,OUTCOME_KEY_ACTION,0,2.799999952316284
+chavi_kadh,chavi kadh,remove_key_context,left,0,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,0,ROLE_PATIENT_REMOVE_KEYS,2,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,0,ROLE_AGENT_UNLOCK_DOOR,3,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,0,ACTION_TAKE_KEYS_OUT,4,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,0,ACTION_USE_KEYS_TO_OPEN,5,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,0,FILLER,6,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,1,OUTCOME_KEY_ACTION,0,4.315349578857422
+chavi_kadh,chavi kadh,remove_key_context,left,1,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,1,ROLE_PATIENT_REMOVE_KEYS,2,0.5789950489997864
+chavi_kadh,chavi kadh,remove_key_context,left,1,ROLE_AGENT_UNLOCK_DOOR,3,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,1,ACTION_TAKE_KEYS_OUT,4,0.5789950489997864
+chavi_kadh,chavi kadh,remove_key_context,left,1,ACTION_USE_KEYS_TO_OPEN,5,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,1,FILLER,6,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,2,OUTCOME_KEY_ACTION,0,6.916051864624023
+chavi_kadh,chavi kadh,remove_key_context,left,2,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,2,ROLE_PATIENT_REMOVE_KEYS,2,1.4657734632492065
+chavi_kadh,chavi kadh,remove_key_context,left,2,ROLE_AGENT_UNLOCK_DOOR,3,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,2,ACTION_TAKE_KEYS_OUT,4,1.4657734632492065
+chavi_kadh,chavi kadh,remove_key_context,left,2,ACTION_USE_KEYS_TO_OPEN,5,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,2,FILLER,6,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,3,OUTCOME_KEY_ACTION,0,11.49209213256836
+chavi_kadh,chavi kadh,remove_key_context,left,3,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,3,ROLE_PATIENT_REMOVE_KEYS,2,2.647012710571289
+chavi_kadh,chavi kadh,remove_key_context,left,3,ROLE_AGENT_UNLOCK_DOOR,3,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,3,ACTION_TAKE_KEYS_OUT,4,2.647012710571289
+chavi_kadh,chavi kadh,remove_key_context,left,3,ACTION_USE_KEYS_TO_OPEN,5,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,3,FILLER,6,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,4,OUTCOME_KEY_ACTION,0,19.305479049682617
+chavi_kadh,chavi kadh,remove_key_context,left,4,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,4,ROLE_PATIENT_REMOVE_KEYS,2,4.447519779205322
+chavi_kadh,chavi kadh,remove_key_context,left,4,ROLE_AGENT_UNLOCK_DOOR,3,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,4,ACTION_TAKE_KEYS_OUT,4,4.447519779205322
+chavi_kadh,chavi kadh,remove_key_context,left,4,ACTION_USE_KEYS_TO_OPEN,5,0.0
+chavi_kadh,chavi kadh,remove_key_context,left,4,FILLER,6,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,0,OUTCOME_KEY_ACTION,0,2.799999952316284
+chavi_kadh,chavi kadh,unlock_with_key_context,right,0,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,0,ROLE_PATIENT_REMOVE_KEYS,2,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,0,ROLE_AGENT_UNLOCK_DOOR,3,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,0,ACTION_TAKE_KEYS_OUT,4,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,0,ACTION_USE_KEYS_TO_OPEN,5,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,0,FILLER,6,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,1,OUTCOME_KEY_ACTION,0,4.315349578857422
+chavi_kadh,chavi kadh,unlock_with_key_context,right,1,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,1,ROLE_PATIENT_REMOVE_KEYS,2,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,1,ROLE_AGENT_UNLOCK_DOOR,3,0.5789950489997864
+chavi_kadh,chavi kadh,unlock_with_key_context,right,1,ACTION_TAKE_KEYS_OUT,4,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,1,ACTION_USE_KEYS_TO_OPEN,5,0.5789950489997864
+chavi_kadh,chavi kadh,unlock_with_key_context,right,1,FILLER,6,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,2,OUTCOME_KEY_ACTION,0,6.916051864624023
+chavi_kadh,chavi kadh,unlock_with_key_context,right,2,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,2,ROLE_PATIENT_REMOVE_KEYS,2,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,2,ROLE_AGENT_UNLOCK_DOOR,3,1.4657734632492065
+chavi_kadh,chavi kadh,unlock_with_key_context,right,2,ACTION_TAKE_KEYS_OUT,4,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,2,ACTION_USE_KEYS_TO_OPEN,5,1.4657734632492065
+chavi_kadh,chavi kadh,unlock_with_key_context,right,2,FILLER,6,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,3,OUTCOME_KEY_ACTION,0,11.49209213256836
+chavi_kadh,chavi kadh,unlock_with_key_context,right,3,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,3,ROLE_PATIENT_REMOVE_KEYS,2,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,3,ROLE_AGENT_UNLOCK_DOOR,3,2.647012710571289
+chavi_kadh,chavi kadh,unlock_with_key_context,right,3,ACTION_TAKE_KEYS_OUT,4,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,3,ACTION_USE_KEYS_TO_OPEN,5,2.647012710571289
+chavi_kadh,chavi kadh,unlock_with_key_context,right,3,FILLER,6,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,4,OUTCOME_KEY_ACTION,0,19.305479049682617
+chavi_kadh,chavi kadh,unlock_with_key_context,right,4,OUTCOME_NO_KEY_ACTION,1,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,4,ROLE_PATIENT_REMOVE_KEYS,2,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,4,ROLE_AGENT_UNLOCK_DOOR,3,4.447519779205322
+chavi_kadh,chavi kadh,unlock_with_key_context,right,4,ACTION_TAKE_KEYS_OUT,4,0.0
+chavi_kadh,chavi kadh,unlock_with_key_context,right,4,ACTION_USE_KEYS_TO_OPEN,5,4.447519779205322
+chavi_kadh,chavi kadh,unlock_with_key_context,right,4,FILLER,6,0.0
+rotti_ta,rotti ta,bring_roti_context,left,0,OUTCOME_ROTI_AVAILABLE,0,2.799999952316284
+rotti_ta,rotti ta,bring_roti_context,left,0,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,bring_roti_context,left,0,ROLE_FETCHER,2,0.0
+rotti_ta,rotti ta,bring_roti_context,left,0,ROLE_COORDINATOR,3,0.0
+rotti_ta,rotti ta,bring_roti_context,left,0,ACTION_BRING_ROTIS,4,0.0
+rotti_ta,rotti ta,bring_roti_context,left,0,ACTION_GET_ROTIS_ARRANGED,5,0.0
+rotti_ta,rotti ta,bring_roti_context,left,0,FILLER,6,0.0
+rotti_ta,rotti ta,bring_roti_context,left,1,OUTCOME_ROTI_AVAILABLE,0,4.315349578857422
+rotti_ta,rotti ta,bring_roti_context,left,1,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,bring_roti_context,left,1,ROLE_FETCHER,2,0.5789950489997864
+rotti_ta,rotti ta,bring_roti_context,left,1,ROLE_COORDINATOR,3,0.0
+rotti_ta,rotti ta,bring_roti_context,left,1,ACTION_BRING_ROTIS,4,0.5789950489997864
+rotti_ta,rotti ta,bring_roti_context,left,1,ACTION_GET_ROTIS_ARRANGED,5,0.0
+rotti_ta,rotti ta,bring_roti_context,left,1,FILLER,6,0.0
+rotti_ta,rotti ta,bring_roti_context,left,2,OUTCOME_ROTI_AVAILABLE,0,6.916051864624023
+rotti_ta,rotti ta,bring_roti_context,left,2,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,bring_roti_context,left,2,ROLE_FETCHER,2,1.4657734632492065
+rotti_ta,rotti ta,bring_roti_context,left,2,ROLE_COORDINATOR,3,0.0
+rotti_ta,rotti ta,bring_roti_context,left,2,ACTION_BRING_ROTIS,4,1.4657734632492065
+rotti_ta,rotti ta,bring_roti_context,left,2,ACTION_GET_ROTIS_ARRANGED,5,0.0
+rotti_ta,rotti ta,bring_roti_context,left,2,FILLER,6,0.0
+rotti_ta,rotti ta,bring_roti_context,left,3,OUTCOME_ROTI_AVAILABLE,0,11.49209213256836
+rotti_ta,rotti ta,bring_roti_context,left,3,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,bring_roti_context,left,3,ROLE_FETCHER,2,2.647012710571289
+rotti_ta,rotti ta,bring_roti_context,left,3,ROLE_COORDINATOR,3,0.0
+rotti_ta,rotti ta,bring_roti_context,left,3,ACTION_BRING_ROTIS,4,2.647012710571289
+rotti_ta,rotti ta,bring_roti_context,left,3,ACTION_GET_ROTIS_ARRANGED,5,0.0
+rotti_ta,rotti ta,bring_roti_context,left,3,FILLER,6,0.0
+rotti_ta,rotti ta,bring_roti_context,left,4,OUTCOME_ROTI_AVAILABLE,0,19.305479049682617
+rotti_ta,rotti ta,bring_roti_context,left,4,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,bring_roti_context,left,4,ROLE_FETCHER,2,4.447519779205322
+rotti_ta,rotti ta,bring_roti_context,left,4,ROLE_COORDINATOR,3,0.0
+rotti_ta,rotti ta,bring_roti_context,left,4,ACTION_BRING_ROTIS,4,4.447519779205322
+rotti_ta,rotti ta,bring_roti_context,left,4,ACTION_GET_ROTIS_ARRANGED,5,0.0
+rotti_ta,rotti ta,bring_roti_context,left,4,FILLER,6,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,0,OUTCOME_ROTI_AVAILABLE,0,2.799999952316284
+rotti_ta,rotti ta,arrange_roti_context,right,0,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,0,ROLE_FETCHER,2,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,0,ROLE_COORDINATOR,3,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,0,ACTION_BRING_ROTIS,4,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,0,ACTION_GET_ROTIS_ARRANGED,5,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,0,FILLER,6,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,1,OUTCOME_ROTI_AVAILABLE,0,4.315349578857422
+rotti_ta,rotti ta,arrange_roti_context,right,1,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,1,ROLE_FETCHER,2,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,1,ROLE_COORDINATOR,3,0.5789950489997864
+rotti_ta,rotti ta,arrange_roti_context,right,1,ACTION_BRING_ROTIS,4,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,1,ACTION_GET_ROTIS_ARRANGED,5,0.5789950489997864
+rotti_ta,rotti ta,arrange_roti_context,right,1,FILLER,6,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,2,OUTCOME_ROTI_AVAILABLE,0,6.916051864624023
+rotti_ta,rotti ta,arrange_roti_context,right,2,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,2,ROLE_FETCHER,2,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,2,ROLE_COORDINATOR,3,1.4657734632492065
+rotti_ta,rotti ta,arrange_roti_context,right,2,ACTION_BRING_ROTIS,4,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,2,ACTION_GET_ROTIS_ARRANGED,5,1.4657734632492065
+rotti_ta,rotti ta,arrange_roti_context,right,2,FILLER,6,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,3,OUTCOME_ROTI_AVAILABLE,0,11.49209213256836
+rotti_ta,rotti ta,arrange_roti_context,right,3,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,3,ROLE_FETCHER,2,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,3,ROLE_COORDINATOR,3,2.647012710571289
+rotti_ta,rotti ta,arrange_roti_context,right,3,ACTION_BRING_ROTIS,4,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,3,ACTION_GET_ROTIS_ARRANGED,5,2.647012710571289
+rotti_ta,rotti ta,arrange_roti_context,right,3,FILLER,6,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,4,OUTCOME_ROTI_AVAILABLE,0,19.305479049682617
+rotti_ta,rotti ta,arrange_roti_context,right,4,OUTCOME_NO_ROTI,1,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,4,ROLE_FETCHER,2,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,4,ROLE_COORDINATOR,3,4.447519779205322
+rotti_ta,rotti ta,arrange_roti_context,right,4,ACTION_BRING_ROTIS,4,0.0
+rotti_ta,rotti ta,arrange_roti_context,right,4,ACTION_GET_ROTIS_ARRANGED,5,4.447519779205322
+rotti_ta,rotti ta,arrange_roti_context,right,4,FILLER,6,0.0
+file_khulvao,file khulvao,clerk_context,left,0,OUTCOME_FILE_OPENED,0,2.799999952316284
+file_khulvao,file khulvao,clerk_context,left,0,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,clerk_context,left,0,ROLE_CLERK_EXECUTOR,2,0.0
+file_khulvao,file khulvao,clerk_context,left,0,ROLE_OFFICIAL_AUTHORIZER,3,0.0
+file_khulvao,file khulvao,clerk_context,left,0,ACTION_OPEN_FILE_PHYSICALLY,4,0.0
+file_khulvao,file khulvao,clerk_context,left,0,ACTION_AUTHORIZE_FILE_OPENING,5,0.0
+file_khulvao,file khulvao,clerk_context,left,0,FILLER,6,0.0
+file_khulvao,file khulvao,clerk_context,left,1,OUTCOME_FILE_OPENED,0,4.315349578857422
+file_khulvao,file khulvao,clerk_context,left,1,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,clerk_context,left,1,ROLE_CLERK_EXECUTOR,2,0.5789950489997864
+file_khulvao,file khulvao,clerk_context,left,1,ROLE_OFFICIAL_AUTHORIZER,3,0.0
+file_khulvao,file khulvao,clerk_context,left,1,ACTION_OPEN_FILE_PHYSICALLY,4,0.5789950489997864
+file_khulvao,file khulvao,clerk_context,left,1,ACTION_AUTHORIZE_FILE_OPENING,5,0.0
+file_khulvao,file khulvao,clerk_context,left,1,FILLER,6,0.0
+file_khulvao,file khulvao,clerk_context,left,2,OUTCOME_FILE_OPENED,0,6.916051864624023
+file_khulvao,file khulvao,clerk_context,left,2,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,clerk_context,left,2,ROLE_CLERK_EXECUTOR,2,1.4657734632492065
+file_khulvao,file khulvao,clerk_context,left,2,ROLE_OFFICIAL_AUTHORIZER,3,0.0
+file_khulvao,file khulvao,clerk_context,left,2,ACTION_OPEN_FILE_PHYSICALLY,4,1.4657734632492065
+file_khulvao,file khulvao,clerk_context,left,2,ACTION_AUTHORIZE_FILE_OPENING,5,0.0
+file_khulvao,file khulvao,clerk_context,left,2,FILLER,6,0.0
+file_khulvao,file khulvao,clerk_context,left,3,OUTCOME_FILE_OPENED,0,11.49209213256836
+file_khulvao,file khulvao,clerk_context,left,3,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,clerk_context,left,3,ROLE_CLERK_EXECUTOR,2,2.647012710571289
+file_khulvao,file khulvao,clerk_context,left,3,ROLE_OFFICIAL_AUTHORIZER,3,0.0
+file_khulvao,file khulvao,clerk_context,left,3,ACTION_OPEN_FILE_PHYSICALLY,4,2.647012710571289
+file_khulvao,file khulvao,clerk_context,left,3,ACTION_AUTHORIZE_FILE_OPENING,5,0.0
+file_khulvao,file khulvao,clerk_context,left,3,FILLER,6,0.0
+file_khulvao,file khulvao,clerk_context,left,4,OUTCOME_FILE_OPENED,0,19.305479049682617
+file_khulvao,file khulvao,clerk_context,left,4,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,clerk_context,left,4,ROLE_CLERK_EXECUTOR,2,4.447519779205322
+file_khulvao,file khulvao,clerk_context,left,4,ROLE_OFFICIAL_AUTHORIZER,3,0.0
+file_khulvao,file khulvao,clerk_context,left,4,ACTION_OPEN_FILE_PHYSICALLY,4,4.447519779205322
+file_khulvao,file khulvao,clerk_context,left,4,ACTION_AUTHORIZE_FILE_OPENING,5,0.0
+file_khulvao,file khulvao,clerk_context,left,4,FILLER,6,0.0
+file_khulvao,file khulvao,official_context,right,0,OUTCOME_FILE_OPENED,0,2.799999952316284
+file_khulvao,file khulvao,official_context,right,0,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,official_context,right,0,ROLE_CLERK_EXECUTOR,2,0.0
+file_khulvao,file khulvao,official_context,right,0,ROLE_OFFICIAL_AUTHORIZER,3,0.0
+file_khulvao,file khulvao,official_context,right,0,ACTION_OPEN_FILE_PHYSICALLY,4,0.0
+file_khulvao,file khulvao,official_context,right,0,ACTION_AUTHORIZE_FILE_OPENING,5,0.0
+file_khulvao,file khulvao,official_context,right,0,FILLER,6,0.0
+file_khulvao,file khulvao,official_context,right,1,OUTCOME_FILE_OPENED,0,4.315349578857422
+file_khulvao,file khulvao,official_context,right,1,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,official_context,right,1,ROLE_CLERK_EXECUTOR,2,0.0
+file_khulvao,file khulvao,official_context,right,1,ROLE_OFFICIAL_AUTHORIZER,3,0.5789950489997864
+file_khulvao,file khulvao,official_context,right,1,ACTION_OPEN_FILE_PHYSICALLY,4,0.0
+file_khulvao,file khulvao,official_context,right,1,ACTION_AUTHORIZE_FILE_OPENING,5,0.5789950489997864
+file_khulvao,file khulvao,official_context,right,1,FILLER,6,0.0
+file_khulvao,file khulvao,official_context,right,2,OUTCOME_FILE_OPENED,0,6.916051864624023
+file_khulvao,file khulvao,official_context,right,2,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,official_context,right,2,ROLE_CLERK_EXECUTOR,2,0.0
+file_khulvao,file khulvao,official_context,right,2,ROLE_OFFICIAL_AUTHORIZER,3,1.4657734632492065
+file_khulvao,file khulvao,official_context,right,2,ACTION_OPEN_FILE_PHYSICALLY,4,0.0
+file_khulvao,file khulvao,official_context,right,2,ACTION_AUTHORIZE_FILE_OPENING,5,1.4657734632492065
+file_khulvao,file khulvao,official_context,right,2,FILLER,6,0.0
+file_khulvao,file khulvao,official_context,right,3,OUTCOME_FILE_OPENED,0,11.49209213256836
+file_khulvao,file khulvao,official_context,right,3,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,official_context,right,3,ROLE_CLERK_EXECUTOR,2,0.0
+file_khulvao,file khulvao,official_context,right,3,ROLE_OFFICIAL_AUTHORIZER,3,2.647012710571289
+file_khulvao,file khulvao,official_context,right,3,ACTION_OPEN_FILE_PHYSICALLY,4,0.0
+file_khulvao,file khulvao,official_context,right,3,ACTION_AUTHORIZE_FILE_OPENING,5,2.647012710571289
+file_khulvao,file khulvao,official_context,right,3,FILLER,6,0.0
+file_khulvao,file khulvao,official_context,right,4,OUTCOME_FILE_OPENED,0,19.305479049682617
+file_khulvao,file khulvao,official_context,right,4,OUTCOME_FILE_CLOSED,1,0.0
+file_khulvao,file khulvao,official_context,right,4,ROLE_CLERK_EXECUTOR,2,0.0
+file_khulvao,file khulvao,official_context,right,4,ROLE_OFFICIAL_AUTHORIZER,3,4.447519779205322
+file_khulvao,file khulvao,official_context,right,4,ACTION_OPEN_FILE_PHYSICALLY,4,0.0
+file_khulvao,file khulvao,official_context,right,4,ACTION_AUTHORIZE_FILE_OPENING,5,4.447519779205322
+file_khulvao,file khulvao,official_context,right,4,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,0,OUTCOME_OPENING_LEARNED,0,2.799999952316284
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,0,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,0,ROLE_DIRECT_LEARNER,2,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,0,ROLE_CAUSATIVE_LEARNER,3,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,0,ACTION_LEARN_TO_OPEN,4,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,0,ACTION_LEARN_TO_MAKE_OPEN,5,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,0,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,1,OUTCOME_OPENING_LEARNED,0,4.315349578857422
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,1,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,1,ROLE_DIRECT_LEARNER,2,0.5789950489997864
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,1,ROLE_CAUSATIVE_LEARNER,3,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,1,ACTION_LEARN_TO_OPEN,4,0.5789950489997864
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,1,ACTION_LEARN_TO_MAKE_OPEN,5,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,1,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,2,OUTCOME_OPENING_LEARNED,0,6.916051864624023
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,2,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,2,ROLE_DIRECT_LEARNER,2,1.4657734632492065
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,2,ROLE_CAUSATIVE_LEARNER,3,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,2,ACTION_LEARN_TO_OPEN,4,1.4657734632492065
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,2,ACTION_LEARN_TO_MAKE_OPEN,5,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,2,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,3,OUTCOME_OPENING_LEARNED,0,11.49209213256836
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,3,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,3,ROLE_DIRECT_LEARNER,2,2.647012710571289
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,3,ROLE_CAUSATIVE_LEARNER,3,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,3,ACTION_LEARN_TO_OPEN,4,2.647012710571289
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,3,ACTION_LEARN_TO_MAKE_OPEN,5,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,3,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,4,OUTCOME_OPENING_LEARNED,0,19.305479049682617
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,4,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,4,ROLE_DIRECT_LEARNER,2,4.447519779205322
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,4,ROLE_CAUSATIVE_LEARNER,3,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,4,ACTION_LEARN_TO_OPEN,4,4.447519779205322
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,4,ACTION_LEARN_TO_MAKE_OPEN,5,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,4,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,0,OUTCOME_OPENING_LEARNED,0,2.799999952316284
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,0,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,0,ROLE_DIRECT_LEARNER,2,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,0,ROLE_CAUSATIVE_LEARNER,3,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,0,ACTION_LEARN_TO_OPEN,4,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,0,ACTION_LEARN_TO_MAKE_OPEN,5,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,0,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,1,OUTCOME_OPENING_LEARNED,0,4.315349578857422
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,1,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,1,ROLE_DIRECT_LEARNER,2,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,1,ROLE_CAUSATIVE_LEARNER,3,0.5789950489997864
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,1,ACTION_LEARN_TO_OPEN,4,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,1,ACTION_LEARN_TO_MAKE_OPEN,5,0.5789950489997864
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,1,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,2,OUTCOME_OPENING_LEARNED,0,6.916051864624023
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,2,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,2,ROLE_DIRECT_LEARNER,2,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,2,ROLE_CAUSATIVE_LEARNER,3,1.4657734632492065
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,2,ACTION_LEARN_TO_OPEN,4,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,2,ACTION_LEARN_TO_MAKE_OPEN,5,1.4657734632492065
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,2,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,3,OUTCOME_OPENING_LEARNED,0,11.49209213256836
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,3,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,3,ROLE_DIRECT_LEARNER,2,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,3,ROLE_CAUSATIVE_LEARNER,3,2.647012710571289
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,3,ACTION_LEARN_TO_OPEN,4,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,3,ACTION_LEARN_TO_MAKE_OPEN,5,2.647012710571289
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,3,FILLER,6,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,4,OUTCOME_OPENING_LEARNED,0,19.305479049682617
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,4,OUTCOME_NOT_OPENED,1,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,4,ROLE_DIRECT_LEARNER,2,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,4,ROLE_CAUSATIVE_LEARNER,3,4.447519779205322
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,4,ACTION_LEARN_TO_OPEN,4,0.0
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,4,ACTION_LEARN_TO_MAKE_OPEN,5,4.447519779205322
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,4,FILLER,6,0.0
+fuck_you,fuck you,affectionate_context,left,0,OUTCOME_INTENSE_ADDRESS,0,2.799999952316284
+fuck_you,fuck you,affectionate_context,left,0,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,affectionate_context,left,0,ROLE_PLAYFUL_INTIMACY,2,0.0
+fuck_you,fuck you,affectionate_context,left,0,ROLE_HOSTILE_REJECTION,3,0.0
+fuck_you,fuck you,affectionate_context,left,0,ACTION_TEASE_FLIRT,4,0.0
+fuck_you,fuck you,affectionate_context,left,0,ACTION_END_CONVERSATION,5,0.0
+fuck_you,fuck you,affectionate_context,left,0,FILLER,6,0.0
+fuck_you,fuck you,affectionate_context,left,1,OUTCOME_INTENSE_ADDRESS,0,4.315349578857422
+fuck_you,fuck you,affectionate_context,left,1,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,affectionate_context,left,1,ROLE_PLAYFUL_INTIMACY,2,0.5789950489997864
+fuck_you,fuck you,affectionate_context,left,1,ROLE_HOSTILE_REJECTION,3,0.0
+fuck_you,fuck you,affectionate_context,left,1,ACTION_TEASE_FLIRT,4,0.5789950489997864
+fuck_you,fuck you,affectionate_context,left,1,ACTION_END_CONVERSATION,5,0.0
+fuck_you,fuck you,affectionate_context,left,1,FILLER,6,0.0
+fuck_you,fuck you,affectionate_context,left,2,OUTCOME_INTENSE_ADDRESS,0,6.916051864624023
+fuck_you,fuck you,affectionate_context,left,2,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,affectionate_context,left,2,ROLE_PLAYFUL_INTIMACY,2,1.4657734632492065
+fuck_you,fuck you,affectionate_context,left,2,ROLE_HOSTILE_REJECTION,3,0.0
+fuck_you,fuck you,affectionate_context,left,2,ACTION_TEASE_FLIRT,4,1.4657734632492065
+fuck_you,fuck you,affectionate_context,left,2,ACTION_END_CONVERSATION,5,0.0
+fuck_you,fuck you,affectionate_context,left,2,FILLER,6,0.0
+fuck_you,fuck you,affectionate_context,left,3,OUTCOME_INTENSE_ADDRESS,0,11.49209213256836
+fuck_you,fuck you,affectionate_context,left,3,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,affectionate_context,left,3,ROLE_PLAYFUL_INTIMACY,2,2.647012710571289
+fuck_you,fuck you,affectionate_context,left,3,ROLE_HOSTILE_REJECTION,3,0.0
+fuck_you,fuck you,affectionate_context,left,3,ACTION_TEASE_FLIRT,4,2.647012710571289
+fuck_you,fuck you,affectionate_context,left,3,ACTION_END_CONVERSATION,5,0.0
+fuck_you,fuck you,affectionate_context,left,3,FILLER,6,0.0
+fuck_you,fuck you,affectionate_context,left,4,OUTCOME_INTENSE_ADDRESS,0,19.305479049682617
+fuck_you,fuck you,affectionate_context,left,4,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,affectionate_context,left,4,ROLE_PLAYFUL_INTIMACY,2,4.447519779205322
+fuck_you,fuck you,affectionate_context,left,4,ROLE_HOSTILE_REJECTION,3,0.0
+fuck_you,fuck you,affectionate_context,left,4,ACTION_TEASE_FLIRT,4,4.447519779205322
+fuck_you,fuck you,affectionate_context,left,4,ACTION_END_CONVERSATION,5,0.0
+fuck_you,fuck you,affectionate_context,left,4,FILLER,6,0.0
+fuck_you,fuck you,angry_context,right,0,OUTCOME_INTENSE_ADDRESS,0,2.799999952316284
+fuck_you,fuck you,angry_context,right,0,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,angry_context,right,0,ROLE_PLAYFUL_INTIMACY,2,0.0
+fuck_you,fuck you,angry_context,right,0,ROLE_HOSTILE_REJECTION,3,0.0
+fuck_you,fuck you,angry_context,right,0,ACTION_TEASE_FLIRT,4,0.0
+fuck_you,fuck you,angry_context,right,0,ACTION_END_CONVERSATION,5,0.0
+fuck_you,fuck you,angry_context,right,0,FILLER,6,0.0
+fuck_you,fuck you,angry_context,right,1,OUTCOME_INTENSE_ADDRESS,0,4.315349578857422
+fuck_you,fuck you,angry_context,right,1,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,angry_context,right,1,ROLE_PLAYFUL_INTIMACY,2,0.0
+fuck_you,fuck you,angry_context,right,1,ROLE_HOSTILE_REJECTION,3,0.5789950489997864
+fuck_you,fuck you,angry_context,right,1,ACTION_TEASE_FLIRT,4,0.0
+fuck_you,fuck you,angry_context,right,1,ACTION_END_CONVERSATION,5,0.5789950489997864
+fuck_you,fuck you,angry_context,right,1,FILLER,6,0.0
+fuck_you,fuck you,angry_context,right,2,OUTCOME_INTENSE_ADDRESS,0,6.916051864624023
+fuck_you,fuck you,angry_context,right,2,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,angry_context,right,2,ROLE_PLAYFUL_INTIMACY,2,0.0
+fuck_you,fuck you,angry_context,right,2,ROLE_HOSTILE_REJECTION,3,1.4657734632492065
+fuck_you,fuck you,angry_context,right,2,ACTION_TEASE_FLIRT,4,0.0
+fuck_you,fuck you,angry_context,right,2,ACTION_END_CONVERSATION,5,1.4657734632492065
+fuck_you,fuck you,angry_context,right,2,FILLER,6,0.0
+fuck_you,fuck you,angry_context,right,3,OUTCOME_INTENSE_ADDRESS,0,11.49209213256836
+fuck_you,fuck you,angry_context,right,3,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,angry_context,right,3,ROLE_PLAYFUL_INTIMACY,2,0.0
+fuck_you,fuck you,angry_context,right,3,ROLE_HOSTILE_REJECTION,3,2.647012710571289
+fuck_you,fuck you,angry_context,right,3,ACTION_TEASE_FLIRT,4,0.0
+fuck_you,fuck you,angry_context,right,3,ACTION_END_CONVERSATION,5,2.647012710571289
+fuck_you,fuck you,angry_context,right,3,FILLER,6,0.0
+fuck_you,fuck you,angry_context,right,4,OUTCOME_INTENSE_ADDRESS,0,19.305479049682617
+fuck_you,fuck you,angry_context,right,4,OUTCOME_LITERAL_THREAT,1,0.0
+fuck_you,fuck you,angry_context,right,4,ROLE_PLAYFUL_INTIMACY,2,0.0
+fuck_you,fuck you,angry_context,right,4,ROLE_HOSTILE_REJECTION,3,4.447519779205322
+fuck_you,fuck you,angry_context,right,4,ACTION_TEASE_FLIRT,4,0.0
+fuck_you,fuck you,angry_context,right,4,ACTION_END_CONVERSATION,5,4.447519779205322
+fuck_you,fuck you,angry_context,right,4,FILLER,6,0.0
+goddamnit,goddamnit,comic_frustration_context,left,0,OUTCOME_EMOTIONAL_OUTBURST,0,2.799999952316284
+goddamnit,goddamnit,comic_frustration_context,left,0,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,comic_frustration_context,left,0,ROLE_SHARED_JOKE,2,0.0
+goddamnit,goddamnit,comic_frustration_context,left,0,ROLE_ACCUSATORY_BLAME,3,0.0
+goddamnit,goddamnit,comic_frustration_context,left,0,ACTION_RELEASE_FRUSTRATION,4,0.0
+goddamnit,goddamnit,comic_frustration_context,left,0,ACTION_ATTACK_OR_BLAME,5,0.0
+goddamnit,goddamnit,comic_frustration_context,left,0,FILLER,6,0.0
+goddamnit,goddamnit,comic_frustration_context,left,1,OUTCOME_EMOTIONAL_OUTBURST,0,4.315349578857422
+goddamnit,goddamnit,comic_frustration_context,left,1,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,comic_frustration_context,left,1,ROLE_SHARED_JOKE,2,0.5789950489997864
+goddamnit,goddamnit,comic_frustration_context,left,1,ROLE_ACCUSATORY_BLAME,3,0.0
+goddamnit,goddamnit,comic_frustration_context,left,1,ACTION_RELEASE_FRUSTRATION,4,0.5789950489997864
+goddamnit,goddamnit,comic_frustration_context,left,1,ACTION_ATTACK_OR_BLAME,5,0.0
+goddamnit,goddamnit,comic_frustration_context,left,1,FILLER,6,0.0
+goddamnit,goddamnit,comic_frustration_context,left,2,OUTCOME_EMOTIONAL_OUTBURST,0,6.916051864624023
+goddamnit,goddamnit,comic_frustration_context,left,2,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,comic_frustration_context,left,2,ROLE_SHARED_JOKE,2,1.4657734632492065
+goddamnit,goddamnit,comic_frustration_context,left,2,ROLE_ACCUSATORY_BLAME,3,0.0
+goddamnit,goddamnit,comic_frustration_context,left,2,ACTION_RELEASE_FRUSTRATION,4,1.4657734632492065
+goddamnit,goddamnit,comic_frustration_context,left,2,ACTION_ATTACK_OR_BLAME,5,0.0
+goddamnit,goddamnit,comic_frustration_context,left,2,FILLER,6,0.0
+goddamnit,goddamnit,comic_frustration_context,left,3,OUTCOME_EMOTIONAL_OUTBURST,0,11.49209213256836
+goddamnit,goddamnit,comic_frustration_context,left,3,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,comic_frustration_context,left,3,ROLE_SHARED_JOKE,2,2.647012710571289
+goddamnit,goddamnit,comic_frustration_context,left,3,ROLE_ACCUSATORY_BLAME,3,0.0
+goddamnit,goddamnit,comic_frustration_context,left,3,ACTION_RELEASE_FRUSTRATION,4,2.647012710571289
+goddamnit,goddamnit,comic_frustration_context,left,3,ACTION_ATTACK_OR_BLAME,5,0.0
+goddamnit,goddamnit,comic_frustration_context,left,3,FILLER,6,0.0
+goddamnit,goddamnit,comic_frustration_context,left,4,OUTCOME_EMOTIONAL_OUTBURST,0,19.305479049682617
+goddamnit,goddamnit,comic_frustration_context,left,4,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,comic_frustration_context,left,4,ROLE_SHARED_JOKE,2,4.447519779205322
+goddamnit,goddamnit,comic_frustration_context,left,4,ROLE_ACCUSATORY_BLAME,3,0.0
+goddamnit,goddamnit,comic_frustration_context,left,4,ACTION_RELEASE_FRUSTRATION,4,4.447519779205322
+goddamnit,goddamnit,comic_frustration_context,left,4,ACTION_ATTACK_OR_BLAME,5,0.0
+goddamnit,goddamnit,comic_frustration_context,left,4,FILLER,6,0.0
+goddamnit,goddamnit,angry_blaming_context,right,0,OUTCOME_EMOTIONAL_OUTBURST,0,2.799999952316284
+goddamnit,goddamnit,angry_blaming_context,right,0,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,angry_blaming_context,right,0,ROLE_SHARED_JOKE,2,0.0
+goddamnit,goddamnit,angry_blaming_context,right,0,ROLE_ACCUSATORY_BLAME,3,0.0
+goddamnit,goddamnit,angry_blaming_context,right,0,ACTION_RELEASE_FRUSTRATION,4,0.0
+goddamnit,goddamnit,angry_blaming_context,right,0,ACTION_ATTACK_OR_BLAME,5,0.0
+goddamnit,goddamnit,angry_blaming_context,right,0,FILLER,6,0.0
+goddamnit,goddamnit,angry_blaming_context,right,1,OUTCOME_EMOTIONAL_OUTBURST,0,4.315349578857422
+goddamnit,goddamnit,angry_blaming_context,right,1,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,angry_blaming_context,right,1,ROLE_SHARED_JOKE,2,0.0
+goddamnit,goddamnit,angry_blaming_context,right,1,ROLE_ACCUSATORY_BLAME,3,0.5789950489997864
+goddamnit,goddamnit,angry_blaming_context,right,1,ACTION_RELEASE_FRUSTRATION,4,0.0
+goddamnit,goddamnit,angry_blaming_context,right,1,ACTION_ATTACK_OR_BLAME,5,0.5789950489997864
+goddamnit,goddamnit,angry_blaming_context,right,1,FILLER,6,0.0
+goddamnit,goddamnit,angry_blaming_context,right,2,OUTCOME_EMOTIONAL_OUTBURST,0,6.916051864624023
+goddamnit,goddamnit,angry_blaming_context,right,2,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,angry_blaming_context,right,2,ROLE_SHARED_JOKE,2,0.0
+goddamnit,goddamnit,angry_blaming_context,right,2,ROLE_ACCUSATORY_BLAME,3,1.4657734632492065
+goddamnit,goddamnit,angry_blaming_context,right,2,ACTION_RELEASE_FRUSTRATION,4,0.0
+goddamnit,goddamnit,angry_blaming_context,right,2,ACTION_ATTACK_OR_BLAME,5,1.4657734632492065
+goddamnit,goddamnit,angry_blaming_context,right,2,FILLER,6,0.0
+goddamnit,goddamnit,angry_blaming_context,right,3,OUTCOME_EMOTIONAL_OUTBURST,0,11.49209213256836
+goddamnit,goddamnit,angry_blaming_context,right,3,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,angry_blaming_context,right,3,ROLE_SHARED_JOKE,2,0.0
+goddamnit,goddamnit,angry_blaming_context,right,3,ROLE_ACCUSATORY_BLAME,3,2.647012710571289
+goddamnit,goddamnit,angry_blaming_context,right,3,ACTION_RELEASE_FRUSTRATION,4,0.0
+goddamnit,goddamnit,angry_blaming_context,right,3,ACTION_ATTACK_OR_BLAME,5,2.647012710571289
+goddamnit,goddamnit,angry_blaming_context,right,3,FILLER,6,0.0
+goddamnit,goddamnit,angry_blaming_context,right,4,OUTCOME_EMOTIONAL_OUTBURST,0,19.305479049682617
+goddamnit,goddamnit,angry_blaming_context,right,4,OUTCOME_NEUTRAL_STATEMENT,1,0.0
+goddamnit,goddamnit,angry_blaming_context,right,4,ROLE_SHARED_JOKE,2,0.0
+goddamnit,goddamnit,angry_blaming_context,right,4,ROLE_ACCUSATORY_BLAME,3,4.447519779205322
+goddamnit,goddamnit,angry_blaming_context,right,4,ACTION_RELEASE_FRUSTRATION,4,0.0
+goddamnit,goddamnit,angry_blaming_context,right,4,ACTION_ATTACK_OR_BLAME,5,4.447519779205322
+goddamnit,goddamnit,angry_blaming_context,right,4,FILLER,6,0.0
+damn_you,damn you,mock_affection_context,left,0,OUTCOME_DIRECT_ADDRESS,0,2.799999952316284
+damn_you,damn you,mock_affection_context,left,0,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,mock_affection_context,left,0,ROLE_AFFECTIONATE_TEASER,2,0.0
+damn_you,damn you,mock_affection_context,left,0,ROLE_HOSTILE_ACCUSER,3,0.0
+damn_you,damn you,mock_affection_context,left,0,ACTION_PLAYFUL_REPROACH,4,0.0
+damn_you,damn you,mock_affection_context,left,0,ACTION_CONDEMN_OR_REJECT,5,0.0
+damn_you,damn you,mock_affection_context,left,0,FILLER,6,0.0
+damn_you,damn you,mock_affection_context,left,1,OUTCOME_DIRECT_ADDRESS,0,4.315349578857422
+damn_you,damn you,mock_affection_context,left,1,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,mock_affection_context,left,1,ROLE_AFFECTIONATE_TEASER,2,0.5789950489997864
+damn_you,damn you,mock_affection_context,left,1,ROLE_HOSTILE_ACCUSER,3,0.0
+damn_you,damn you,mock_affection_context,left,1,ACTION_PLAYFUL_REPROACH,4,0.5789950489997864
+damn_you,damn you,mock_affection_context,left,1,ACTION_CONDEMN_OR_REJECT,5,0.0
+damn_you,damn you,mock_affection_context,left,1,FILLER,6,0.0
+damn_you,damn you,mock_affection_context,left,2,OUTCOME_DIRECT_ADDRESS,0,6.916051864624023
+damn_you,damn you,mock_affection_context,left,2,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,mock_affection_context,left,2,ROLE_AFFECTIONATE_TEASER,2,1.4657734632492065
+damn_you,damn you,mock_affection_context,left,2,ROLE_HOSTILE_ACCUSER,3,0.0
+damn_you,damn you,mock_affection_context,left,2,ACTION_PLAYFUL_REPROACH,4,1.4657734632492065
+damn_you,damn you,mock_affection_context,left,2,ACTION_CONDEMN_OR_REJECT,5,0.0
+damn_you,damn you,mock_affection_context,left,2,FILLER,6,0.0
+damn_you,damn you,mock_affection_context,left,3,OUTCOME_DIRECT_ADDRESS,0,11.49209213256836
+damn_you,damn you,mock_affection_context,left,3,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,mock_affection_context,left,3,ROLE_AFFECTIONATE_TEASER,2,2.647012710571289
+damn_you,damn you,mock_affection_context,left,3,ROLE_HOSTILE_ACCUSER,3,0.0
+damn_you,damn you,mock_affection_context,left,3,ACTION_PLAYFUL_REPROACH,4,2.647012710571289
+damn_you,damn you,mock_affection_context,left,3,ACTION_CONDEMN_OR_REJECT,5,0.0
+damn_you,damn you,mock_affection_context,left,3,FILLER,6,0.0
+damn_you,damn you,mock_affection_context,left,4,OUTCOME_DIRECT_ADDRESS,0,19.305479049682617
+damn_you,damn you,mock_affection_context,left,4,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,mock_affection_context,left,4,ROLE_AFFECTIONATE_TEASER,2,4.447519779205322
+damn_you,damn you,mock_affection_context,left,4,ROLE_HOSTILE_ACCUSER,3,0.0
+damn_you,damn you,mock_affection_context,left,4,ACTION_PLAYFUL_REPROACH,4,4.447519779205322
+damn_you,damn you,mock_affection_context,left,4,ACTION_CONDEMN_OR_REJECT,5,0.0
+damn_you,damn you,mock_affection_context,left,4,FILLER,6,0.0
+damn_you,damn you,curse_hostile_context,right,0,OUTCOME_DIRECT_ADDRESS,0,2.799999952316284
+damn_you,damn you,curse_hostile_context,right,0,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,curse_hostile_context,right,0,ROLE_AFFECTIONATE_TEASER,2,0.0
+damn_you,damn you,curse_hostile_context,right,0,ROLE_HOSTILE_ACCUSER,3,0.0
+damn_you,damn you,curse_hostile_context,right,0,ACTION_PLAYFUL_REPROACH,4,0.0
+damn_you,damn you,curse_hostile_context,right,0,ACTION_CONDEMN_OR_REJECT,5,0.0
+damn_you,damn you,curse_hostile_context,right,0,FILLER,6,0.0
+damn_you,damn you,curse_hostile_context,right,1,OUTCOME_DIRECT_ADDRESS,0,4.315349578857422
+damn_you,damn you,curse_hostile_context,right,1,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,curse_hostile_context,right,1,ROLE_AFFECTIONATE_TEASER,2,0.0
+damn_you,damn you,curse_hostile_context,right,1,ROLE_HOSTILE_ACCUSER,3,0.5789950489997864
+damn_you,damn you,curse_hostile_context,right,1,ACTION_PLAYFUL_REPROACH,4,0.0
+damn_you,damn you,curse_hostile_context,right,1,ACTION_CONDEMN_OR_REJECT,5,0.5789950489997864
+damn_you,damn you,curse_hostile_context,right,1,FILLER,6,0.0
+damn_you,damn you,curse_hostile_context,right,2,OUTCOME_DIRECT_ADDRESS,0,6.916051864624023
+damn_you,damn you,curse_hostile_context,right,2,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,curse_hostile_context,right,2,ROLE_AFFECTIONATE_TEASER,2,0.0
+damn_you,damn you,curse_hostile_context,right,2,ROLE_HOSTILE_ACCUSER,3,1.4657734632492065
+damn_you,damn you,curse_hostile_context,right,2,ACTION_PLAYFUL_REPROACH,4,0.0
+damn_you,damn you,curse_hostile_context,right,2,ACTION_CONDEMN_OR_REJECT,5,1.4657734632492065
+damn_you,damn you,curse_hostile_context,right,2,FILLER,6,0.0
+damn_you,damn you,curse_hostile_context,right,3,OUTCOME_DIRECT_ADDRESS,0,11.49209213256836
+damn_you,damn you,curse_hostile_context,right,3,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,curse_hostile_context,right,3,ROLE_AFFECTIONATE_TEASER,2,0.0
+damn_you,damn you,curse_hostile_context,right,3,ROLE_HOSTILE_ACCUSER,3,2.647012710571289
+damn_you,damn you,curse_hostile_context,right,3,ACTION_PLAYFUL_REPROACH,4,0.0
+damn_you,damn you,curse_hostile_context,right,3,ACTION_CONDEMN_OR_REJECT,5,2.647012710571289
+damn_you,damn you,curse_hostile_context,right,3,FILLER,6,0.0
+damn_you,damn you,curse_hostile_context,right,4,OUTCOME_DIRECT_ADDRESS,0,19.305479049682617
+damn_you,damn you,curse_hostile_context,right,4,OUTCOME_LITERAL_CURSE,1,0.0
+damn_you,damn you,curse_hostile_context,right,4,ROLE_AFFECTIONATE_TEASER,2,0.0
+damn_you,damn you,curse_hostile_context,right,4,ROLE_HOSTILE_ACCUSER,3,4.447519779205322
+damn_you,damn you,curse_hostile_context,right,4,ACTION_PLAYFUL_REPROACH,4,0.0
+damn_you,damn you,curse_hostile_context,right,4,ACTION_CONDEMN_OR_REJECT,5,4.447519779205322
+damn_you,damn you,curse_hostile_context,right,4,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,0,OUTCOME_INTENSE_INSULT_FORM,0,2.799999952316284
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,0,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,0,ROLE_INTIMATE_ROAST,2,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,0,ROLE_AGGRESSIVE_INSULT,3,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,0,ACTION_AFFECTIONATE_RIBBING,4,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,0,ACTION_ESCALATE_CONFLICT,5,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,0,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,1,OUTCOME_INTENSE_INSULT_FORM,0,4.315349578857422
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,1,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,1,ROLE_INTIMATE_ROAST,2,0.5789950489997864
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,1,ROLE_AGGRESSIVE_INSULT,3,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,1,ACTION_AFFECTIONATE_RIBBING,4,0.5789950489997864
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,1,ACTION_ESCALATE_CONFLICT,5,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,1,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,2,OUTCOME_INTENSE_INSULT_FORM,0,6.916051864624023
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,2,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,2,ROLE_INTIMATE_ROAST,2,1.4657734632492065
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,2,ROLE_AGGRESSIVE_INSULT,3,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,2,ACTION_AFFECTIONATE_RIBBING,4,1.4657734632492065
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,2,ACTION_ESCALATE_CONFLICT,5,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,2,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,3,OUTCOME_INTENSE_INSULT_FORM,0,11.49209213256836
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,3,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,3,ROLE_INTIMATE_ROAST,2,2.647012710571289
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,3,ROLE_AGGRESSIVE_INSULT,3,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,3,ACTION_AFFECTIONATE_RIBBING,4,2.647012710571289
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,3,ACTION_ESCALATE_CONFLICT,5,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,3,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,4,OUTCOME_INTENSE_INSULT_FORM,0,19.305479049682617
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,4,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,4,ROLE_INTIMATE_ROAST,2,4.447519779205322
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,4,ROLE_AGGRESSIVE_INSULT,3,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,4,ACTION_AFFECTIONATE_RIBBING,4,4.447519779205322
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,4,ACTION_ESCALATE_CONFLICT,5,0.0
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,4,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,0,OUTCOME_INTENSE_INSULT_FORM,0,2.799999952316284
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,0,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,0,ROLE_INTIMATE_ROAST,2,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,0,ROLE_AGGRESSIVE_INSULT,3,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,0,ACTION_AFFECTIONATE_RIBBING,4,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,0,ACTION_ESCALATE_CONFLICT,5,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,0,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,1,OUTCOME_INTENSE_INSULT_FORM,0,4.315349578857422
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,1,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,1,ROLE_INTIMATE_ROAST,2,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,1,ROLE_AGGRESSIVE_INSULT,3,0.5789950489997864
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,1,ACTION_AFFECTIONATE_RIBBING,4,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,1,ACTION_ESCALATE_CONFLICT,5,0.5789950489997864
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,1,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,2,OUTCOME_INTENSE_INSULT_FORM,0,6.916051864624023
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,2,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,2,ROLE_INTIMATE_ROAST,2,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,2,ROLE_AGGRESSIVE_INSULT,3,1.4657734632492065
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,2,ACTION_AFFECTIONATE_RIBBING,4,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,2,ACTION_ESCALATE_CONFLICT,5,1.4657734632492065
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,2,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,3,OUTCOME_INTENSE_INSULT_FORM,0,11.49209213256836
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,3,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,3,ROLE_INTIMATE_ROAST,2,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,3,ROLE_AGGRESSIVE_INSULT,3,2.647012710571289
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,3,ACTION_AFFECTIONATE_RIBBING,4,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,3,ACTION_ESCALATE_CONFLICT,5,2.647012710571289
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,3,FILLER,6,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,4,OUTCOME_INTENSE_INSULT_FORM,0,19.305479049682617
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,4,OUTCOME_LITERAL_DESCRIPTION,1,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,4,ROLE_INTIMATE_ROAST,2,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,4,ROLE_AGGRESSIVE_INSULT,3,4.447519779205322
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,4,ACTION_AFFECTIONATE_RIBBING,4,0.0
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,4,ACTION_ESCALATE_CONFLICT,5,4.447519779205322
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,4,FILLER,6,0.0

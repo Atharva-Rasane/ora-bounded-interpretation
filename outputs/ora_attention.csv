@@ -1,0 +1,65 @@
+task,surface,condition,condition_side,layer,attention_to_context,attention_to_target_self
+chavi_kadh,chavi kadh,remove_key_context,left,1,0.22012966871261597,0.779870331287384
+chavi_kadh,chavi kadh,remove_key_context,left,2,0.12275642156600952,0.8772435188293457
+chavi_kadh,chavi kadh,remove_key_context,left,3,0.029119323939085007,0.9708806872367859
+chavi_kadh,chavi kadh,remove_key_context,left,4,0.00017071269394364208,0.9998292922973633
+chavi_kadh,chavi kadh,unlock_with_key_context,right,1,0.22012966871261597,0.779870331287384
+chavi_kadh,chavi kadh,unlock_with_key_context,right,2,0.12275642156600952,0.8772435188293457
+chavi_kadh,chavi kadh,unlock_with_key_context,right,3,0.029119323939085007,0.9708806872367859
+chavi_kadh,chavi kadh,unlock_with_key_context,right,4,0.00017071269394364208,0.9998292922973633
+rotti_ta,rotti ta,bring_roti_context,left,1,0.22012966871261597,0.779870331287384
+rotti_ta,rotti ta,bring_roti_context,left,2,0.12275642156600952,0.8772435188293457
+rotti_ta,rotti ta,bring_roti_context,left,3,0.029119323939085007,0.9708806872367859
+rotti_ta,rotti ta,bring_roti_context,left,4,0.00017071269394364208,0.9998292922973633
+rotti_ta,rotti ta,arrange_roti_context,right,1,0.22012966871261597,0.779870331287384
+rotti_ta,rotti ta,arrange_roti_context,right,2,0.12275642156600952,0.8772435188293457
+rotti_ta,rotti ta,arrange_roti_context,right,3,0.029119323939085007,0.9708806872367859
+rotti_ta,rotti ta,arrange_roti_context,right,4,0.00017071269394364208,0.9998292922973633
+file_khulvao,file khulvao,clerk_context,left,1,0.22012966871261597,0.779870331287384
+file_khulvao,file khulvao,clerk_context,left,2,0.12275642156600952,0.8772435188293457
+file_khulvao,file khulvao,clerk_context,left,3,0.029119323939085007,0.9708806872367859
+file_khulvao,file khulvao,clerk_context,left,4,0.00017071269394364208,0.9998292922973633
+file_khulvao,file khulvao,official_context,right,1,0.22012966871261597,0.779870331287384
+file_khulvao,file khulvao,official_context,right,2,0.12275642156600952,0.8772435188293457
+file_khulvao,file khulvao,official_context,right,3,0.029119323939085007,0.9708806872367859
+file_khulvao,file khulvao,official_context,right,4,0.00017071269394364208,0.9998292922973633
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,1,0.22012966871261597,0.779870331287384
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,2,0.12275642156600952,0.8772435188293457
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,3,0.029119323939085007,0.9708806872367859
+khulvane_ka_sikh,khulvane-ka sikh,learn_execution_context,left,4,0.00017071269394364208,0.9998292922973633
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,1,0.22012966871261597,0.779870331287384
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,2,0.12275642156600952,0.8772435188293457
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,3,0.029119323939085007,0.9708806872367859
+khulvane_ka_sikh,khulvane-ka sikh,learn_causation_context,right,4,0.00017071269394364208,0.9998292922973633
+fuck_you,fuck you,affectionate_context,left,1,0.22012966871261597,0.779870331287384
+fuck_you,fuck you,affectionate_context,left,2,0.12275642156600952,0.8772435188293457
+fuck_you,fuck you,affectionate_context,left,3,0.029119323939085007,0.9708806872367859
+fuck_you,fuck you,affectionate_context,left,4,0.00017071269394364208,0.9998292922973633
+fuck_you,fuck you,angry_context,right,1,0.22012966871261597,0.779870331287384
+fuck_you,fuck you,angry_context,right,2,0.12275642156600952,0.8772435188293457
+fuck_you,fuck you,angry_context,right,3,0.029119323939085007,0.9708806872367859
+fuck_you,fuck you,angry_context,right,4,0.00017071269394364208,0.9998292922973633
+goddamnit,goddamnit,comic_frustration_context,left,1,0.22012966871261597,0.779870331287384
+goddamnit,goddamnit,comic_frustration_context,left,2,0.12275642156600952,0.8772435188293457
+goddamnit,goddamnit,comic_frustration_context,left,3,0.029119323939085007,0.9708806872367859
+goddamnit,goddamnit,comic_frustration_context,left,4,0.00017071269394364208,0.9998292922973633
+goddamnit,goddamnit,angry_blaming_context,right,1,0.22012966871261597,0.779870331287384
+goddamnit,goddamnit,angry_blaming_context,right,2,0.12275642156600952,0.8772435188293457
+goddamnit,goddamnit,angry_blaming_context,right,3,0.029119323939085007,0.9708806872367859
+goddamnit,goddamnit,angry_blaming_context,right,4,0.00017071269394364208,0.9998292922973633
+damn_you,damn you,mock_affection_context,left,1,0.22012966871261597,0.779870331287384
+damn_you,damn you,mock_affection_context,left,2,0.12275642156600952,0.8772435188293457
+damn_you,damn you,mock_affection_context,left,3,0.029119323939085007,0.9708806872367859
+damn_you,damn you,mock_affection_context,left,4,0.00017071269394364208,0.9998292922973633
+damn_you,damn you,curse_hostile_context,right,1,0.22012966871261597,0.779870331287384
+damn_you,damn you,curse_hostile_context,right,2,0.12275642156600952,0.8772435188293457
+damn_you,damn you,curse_hostile_context,right,3,0.029119323939085007,0.9708806872367859
+damn_you,damn you,curse_hostile_context,right,4,0.00017071269394364208,0.9998292922973633
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,1,0.22012966871261597,0.779870331287384
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,2,0.12275642156600952,0.8772435188293457
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,3,0.029119323939085007,0.9708806872367859
+motherfucking_bastard,motherfucking bastard,affectionate_roast_context,left,4,0.00017071269394364208,0.9998292922973633
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,1,0.22012966871261597,0.779870331287384
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,2,0.12275642156600952,0.8772435188293457
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,3,0.029119323939085007,0.9708806872367859
+motherfucking_bastard,motherfucking bastard,violent_insult_context,right,4,0.00017071269394364208,0.9998292922973633

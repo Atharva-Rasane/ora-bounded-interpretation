@@ -1,0 +1,13 @@
+{
+  "model": "distilgpt2",
+  "num_rows": 5000,
+  "num_layers": 7,
+  "d_model": 768,
+  "shape": [
+    5000,
+    7,
+    2,
+    768
+  ],
+  "hidden_memmap": "/Users/manodyna/Desktop/Research/interpretability/empirical/large_json_experiment/features/hidden_prompt_response_fp16.dat"
+}
